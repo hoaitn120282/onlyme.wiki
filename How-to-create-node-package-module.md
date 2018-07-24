@@ -15,7 +15,7 @@ In that file, add a function as a property of the exports object. This will make
 exports.printMsg = function() {
   console.log("This is a message from the demo package");
 }
-### Example package.json
+### Example package.json file
 
 {
   "name": "package-name",
