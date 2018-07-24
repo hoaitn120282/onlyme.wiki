@@ -15,6 +15,27 @@ In that file, add a function as a property of the exports object. This will make
 exports.printMsg = function() {
   console.log("This is a message from the demo package");
 }
+### Example package.json
+
+{
+  "name": "package-name",
+  "version": "x.x.x",
+  "description": "Something for description in your package",
+  "main": "index.js",
+  "repository:"{
+   "type":"git",
+   "url":"your git link"
+  },
+  "scripts": {
+    "test": "some command"
+  },
+  "keywords": [
+    "package-name"
+  ],
+  "author": "your name",
+  "license": "ISC"
+}
+
 ### Test
 1. Publish your package to npm.
 2. Make a new directory outside of your project.
