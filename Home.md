@@ -3,7 +3,8 @@
 ### Highlight Features
 1. Use Express framework for core NodeJS
 2. Use Sequelize ORM to work with database layer.
-3. Use some popular package use in this core:
+3. Design pattern: #MVC
+4. Use some popular package use in this core:
 * fontawesome-free version 5.1.0
 * bootstrap-social version 7.0.2
 * octokit/rest version 15.9.2
