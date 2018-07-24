@@ -63,7 +63,5 @@ Sequelize CLI is always looking for contributions. You can help us with fixing b
 Please read [contributing documentation](CONTRIBUTING.md)
 
 ## Documentation
-
+- [Fully Sequelize documents](http://docs.sequelizejs.com)
 - [Migrations Documentation](http://docs.sequelizejs.com/manual/tutorial/migrations.html)
-- [CLI Options](docs/README.md)
-- [Frequently Asked Questions](docs/FAQ.md)
