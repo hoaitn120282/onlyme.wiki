@@ -1,12 +1,12 @@
 ## Welcome to the QSoft Starter Kit wiki!
 
-### Highlight Features
+### Highlight Architecture
 #### 1. Use Express framework for core NodeJS
 #### 2. Use Sequelize ORM to work with database layer.
-#### 3. Design pattern: 
+#### 3. Design Pattern: 
 * [MVC](https://www.sitepoint.com/node-js-mvc-application/)
 * [Package base](https://nodesource.com/blog/the-basics-of-package-json-in-node-js-and-npm)
-#### 4. Use some popular package use in this core:
+#### 4. Use some package use in this core:
 * fontawesome-free version 5.1.0
 * bootstrap-social version 7.0.2
 * octokit/rest version 15.9.2
@@ -50,3 +50,8 @@
 * url-pattern version 1.0.3
 * validator version 10.4.0
 
+### Some Document Related:
+[Express](https://expressjs.com)
+[Sequelize](http://docs.sequelizejs.com)
+[Paypal](https://developer.paypal.com/docs/api/)
+[Stripe](https://stripe.com/docs/api)
