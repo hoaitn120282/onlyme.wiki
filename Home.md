@@ -1,1 +1,1 @@
-Welcome to the qsoft-starter wiki!
+# Welcome to the QSoft Starter Kit wiki!
