@@ -1,6 +1,6 @@
 Node.js modules are a type of package that can be published to npm. To create a new module, start by creating a package.json file.
 
-##Detail setup
+## Detail setup
 Use npm init to create package.json. It will prompt you for values for fields. The two required fields are 'name' and 'version'. You'll also need to set a value for 'main'. You can use the default, index.js. These steps are described in detail in Chapter 5.
 
 If you want to add information for the author field, use the following format (email and website are both optional):
