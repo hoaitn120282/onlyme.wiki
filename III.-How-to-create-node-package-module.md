@@ -11,10 +11,12 @@ Your Name <email@example.com> (http://example.com)
 Once your package.json file is created, you'll want to create the file that will be loaded when your module is required. The default name for this file is index.js.
 
 In that file, add a function as a property of the exports object. This will make the function available to other code.
-
+```js
 exports.printMsg = function() {
   console.log("This is a message from the demo package");
 }
+```
+
 ### Example package.json file
 
 {
