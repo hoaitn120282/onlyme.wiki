@@ -57,8 +57,37 @@ Options:
 ```
 ## Example create model & migration
 ```
-sequelize model:create --name=TableName --attributes [filedName:dataType]
+sequelize model:create --name=[TableName] --attributes [filedName:dataType]
 ```
+
+In order to associate the models with each other, you need to change the models
+like this:
+
+```js
+// task.js
+// ...
+  Task.associate = function(models) {
+    // Using additional options like CASCADE etc for demonstration
+    // Can also simply do Task.belongsTo(models.User);
+    Task.belongsTo(models.User, {
+      onDelete: "CASCADE",
+      foreignKey: {
+        allowNull: false
+      }
+    });
+  }
+// ...
+```
+
+```js
+// user.js
+// ...
+  User.associate = function(models) {
+    User.hasMany(models.Task);
+  }
+// ...
+```
+
 ## Documentation
 - [Fully Sequelize documents](http://docs.sequelizejs.com)
 - [Migrations Documentation](http://docs.sequelizejs.com/manual/tutorial/migrations.html)
