@@ -55,7 +55,10 @@ Options:
   --version  Show version number                                         [boolean]
   --help     Show help                                                   [boolean]
 ```
-
+## Example create model & migration
+```
+sequelize model:create --name=TableName --attributes [filedName:dataType]
+```
 ## Documentation
 - [Fully Sequelize documents](http://docs.sequelizejs.com)
 - [Migrations Documentation](http://docs.sequelizejs.com/manual/tutorial/migrations.html)
