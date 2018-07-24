@@ -18,7 +18,7 @@ exports.printMsg = function() {
 ```
 
 ### Example package.json file
-
+```js
 {
   "name": "package-name",
   "version": "x.x.x",
@@ -37,6 +37,7 @@ exports.printMsg = function() {
   "author": "your name",
   "license": "ISC"
 }
+```
 
 ### Test
 1. Publish your package to npm.
