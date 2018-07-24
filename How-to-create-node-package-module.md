@@ -39,7 +39,7 @@ exports.printMsg = function() {
 ### Test
 1. Publish your package to npm.
 2. Make a new directory outside of your project.
-3. Switch to the new directory (cd)
+3. Switch to the new directory (use command line)
 4. Run npm install <package>.
 5. Create a test.js file which requires the package and calls the method.
 6. Run node test.js. The message sent to the console.log should appear.
