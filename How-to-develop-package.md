@@ -14,7 +14,7 @@ $ exports.printMsg = function() {
 $  console.log("This is a message from the demo package");
 $ }
 
-##est:
+## Test:
 
 Publish your package to npm.
 Make a new directory outside of your project.
