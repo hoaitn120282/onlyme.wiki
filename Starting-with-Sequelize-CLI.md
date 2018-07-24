@@ -56,12 +56,6 @@ Options:
   --help     Show help                                                   [boolean]
 ```
 
-## Contributing
-
-Sequelize CLI is always looking for contributions. You can help us with fixing bugs, reporting bugs or improving documentation.
-
-Please read [contributing documentation](CONTRIBUTING.md)
-
 ## Documentation
 - [Fully Sequelize documents](http://docs.sequelizejs.com)
 - [Migrations Documentation](http://docs.sequelizejs.com/manual/tutorial/migrations.html)
