@@ -26,4 +26,6 @@ yourArrayFieldName: {
 ```
 ## For Postgres SQL, please see as below:
 ```
-yourArrayFieldName: Sequelize.ARRAY(Sequelize.[DATA-TYPE](http://docs.sequelizejs.com/variable/index.html#static-variable-DataTypes))
+yourArrayFieldName: Sequelize.ARRAY(Sequelize.[DATA-TYPE])
+```
+[Read more about data type](http://docs.sequelizejs.com/variable/index.html#static-variable-DataTypes)
