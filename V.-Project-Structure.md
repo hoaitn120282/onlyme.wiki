@@ -1,8 +1,8 @@
 | Name                               | Description                                                  |
 | ---------------------------------- | ------------------------------------------------------------ |
 | **config**/passport.js             | Passport Local and OAuth strategies, plus login middleware.  |
-| **src/controllers/home.js      | Controller for home page (index).                            |
-| **src/controllers/user.js     | Controller for user account management.                      |
+| **/src/controllers/home.js      | Controller for home page (index).                            |
+| **/src/controllers/user.js     | Controller for user account management.                      |
 | **models**/User.js                 | Mongoose schema and model for User.                          |
 | **public**/                        | Static assets (fonts, css, js, img).                         |
 | **public**/**js**/application.js   | Specify client-side JavaScript dependencies.                 |
