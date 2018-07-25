@@ -7,10 +7,21 @@
 * [MVC](https://www.sitepoint.com/node-js-mvc-application/)
 * [Package base](https://nodesource.com/blog/the-basics-of-package-json-in-node-js-and-npm)
 #### 4. Get Started
-```Clone source code
+##### Clone source code
+```
 git clone https://github.com/hoaitn120282/qsoft-starter.git
 ```
-```Install node module
+##### Install node module
+```
 npm install
 ```
+##### Run test
+```Run test
+npm test
+```
+##### Run application
+```
+npm start OR node app.js
+```
+
 
