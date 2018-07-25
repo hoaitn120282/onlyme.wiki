@@ -1,5 +1,5 @@
 ## For MySQL, please see detail as below:
-### Case 1
+#### Case 1
 ```
     yourArrayFieldName: { 
         type: DataTypes.STRING, 
@@ -11,7 +11,7 @@
         }
     }
 ```
-### Case 2
+#### Case 2
 ```
 yourArrayFieldName: {
     type: Sequelize.STRING,
