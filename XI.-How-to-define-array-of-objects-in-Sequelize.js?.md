@@ -1,4 +1,4 @@
-You have two way to do this, please see detail as below
+## For MySQL, please see detail as below:
 ### Case 1
 ```
     yourArrayFieldName: { 
@@ -24,3 +24,6 @@ yourArrayFieldName: {
     },
 }
 ```
+## For Postgres SQL, please see as below:
+```
+yourArrayFieldName: Sequelize.ARRAY(Sequelize.[DATA-TYPE](http://docs.sequelizejs.com/variable/index.html#static-variable-DataTypes))
