@@ -66,11 +66,16 @@ Options:
   --version  Show version number                                         [boolean]
   --help     Show help                                                   [boolean]
 ```
-## Example create model & migration
+## Example create model & migration or seeder
 ```
-sequelize model:create --name=[TableName] --attributes [filedName:dataType]
+sequelize model:create --name=[tableName] --attributes [filedName:dataType]
 ```
+```
+sequelize seed:create --name=[fileName] 
+```
+**Note: //It will include prefix by timestamps to make unique name for seeder & migration file.
 
+## Example define associate
 In order to associate the models with each other, you need to change the models
 like this:
 
