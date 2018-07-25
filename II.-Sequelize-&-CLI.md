@@ -25,7 +25,17 @@ You should be able to run CLI with
 ```bash
 $ node_modules/.bin/sequelize
 ```
+### Config store folder
+```js
+const path = require('path');
 
+module.exports = {
+  "config": path.resolve('config', 'database.json'),
+  "models-path": path.resolve('./src/models'),
+  "seeders-path": path.resolve('./src/seeders'),
+  "migrations-path": path.resolve('./src/migrations')
+};
+```
 ### Usage
 ```
 Sequelize CLI [Node: 6.11.2, CLI: 3.0.0, ORM: 4.8.0]
