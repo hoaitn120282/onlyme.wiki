@@ -73,7 +73,9 @@ sequelize model:create --name=[tableName] --attributes [filedName:dataType]
 ```
 sequelize seed:create --name=[fileName] 
 ```
-**Note: //It will include prefix by timestamps to make unique name for seeder & migration file.
+**Note:
+  - It will automatically generate migration file after generated model file. 
+  - It will include prefix by timestamps to make unique name for seeder & migration file.
 
 ## Example define associate
 In order to associate the models with each other, you need to change the models
