@@ -26,6 +26,7 @@ You should be able to run CLI with
 $ node_modules/.bin/sequelize
 ```
 ### Config store folder
+Create a file called .sequelizerc and write code the following
 ```js
 const path = require('path');
 
