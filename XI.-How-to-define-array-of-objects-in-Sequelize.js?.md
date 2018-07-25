@@ -13,14 +13,14 @@ You have two way to do this, please see detail as below
 ```
 ### Case 2
 ```
-favColors: {
+yourArrayFieldName: {
     type: Sequelize.STRING,
     allowNull: false,
     get() {
-        return this.getDataValue('favColors').split(';')
+        return this.getDataValue('yourArrayFieldName').split(';')
     },
     set(val) {
-       this.setDataValue('favColors',val.join(';'));
+       this.setDataValue('yourArrayFieldName',val.join(';'));
     },
 }
 ```
