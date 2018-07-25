@@ -8,7 +8,7 @@
 | cheerio                         | Scrape web pages using jQuery-style syntax.                             |
 | clockwork                       | Clockwork SMS API library.                                              |
 | compression                     | Node.js compression middleware.                                         |
-| connect-mongo                   | MongoDB session store for Express.                                      |
+| sequelize & sequelize cli       | Sequelize ORM library for Node.js.                                      |
 | dotenv                          | Loads environment variables from .env file.                             |
 | errorhandler                    | Development-only error handler middleware.                              |
 | eslint                          | Linter JavaScript.                                                      |
@@ -26,7 +26,8 @@
 | lob                             | Lob API library.                                                        |
 | lusca                           | CSRF middleware.                                                        |
 | mocha                           | Test framework.                                                         |
-| mongoose                        | MongoDB ODM.                                                            |
+| pg & pg-hstore                  | Postgress library for Node.js.                                          |
+| mysql & mysql2                  | MySQL library for Node.js.                                              |
 | morgan                          | HTTP request logger middleware for node.js.                             |
 | multer                          | Node.js middleware for handling `multipart/form-data`.                  |
 | node-foursquare                 | Foursquare API library.                                                 |
