@@ -6,3 +6,11 @@
 #### 3. Design Pattern: 
 * [MVC](https://www.sitepoint.com/node-js-mvc-application/)
 * [Package base](https://nodesource.com/blog/the-basics-of-package-json-in-node-js-and-npm)
+#### 4. Get Started
+```Clone source code
+git clone https://github.com/hoaitn120282/qsoft-starter.git
+```
+```Install node module
+npm install
+```
+
